@@ -1,0 +1,92 @@
+/* 1. Tipografía moderna y reset básico */
+body { 
+    margin: 0; 
+    padding: 0; 
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+    background-color: #f4f4f9;
+}
+#map { position: absolute; top: 0; bottom: 0; width: 100%; }
+
+/* 2. Animaciones fluidas para todos los botones */
+button {
+    transition: all 0.2s ease-in-out;
+}
+button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2) !important;
+}
+button:active {
+    transform: translateY(0);
+}
+
+/* 3. Estilo premium para el globo flotante (Efecto Vidrio) */
+.mapboxgl-popup-content {
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.5);
+}
+.popup-titulo { 
+    font-weight: 800; 
+    font-size: 17px; 
+    color: #003366; 
+    margin-bottom: 6px; 
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.popup-info { font-size: 13px; color: #555; }
+
+/* 4. Barra de scroll personalizada */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: rgba(0,0,0,0.05); 
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+    background: #003366; 
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #002244; 
+}
+
+/* 5. Interacción suave para los menús desplegables */
+select {
+    transition: border-color 0.2s;
+    cursor: pointer;
+    outline: none;
+}
+select:hover, select:focus {
+    border-color: #003366 !important;
+}
+
+/* 6. Panel de Estado Inferior (Efecto Vidrio) */
+#panel-estado {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    z-index: 10;
+    width: 300px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    display: none; /* Empieza oculto */
+    transition: opacity 0.3s;
+}
+#panel-estado-titulo {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+#panel-estado-mensaje {
+    font-size: 12px;
+    color: #555;
+    line-height: 1.4;
+}
